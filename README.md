@@ -5,16 +5,16 @@
 
 AI models worth knowing about if you build with AI, and why each one matters.
 
-**Last updated:** 4 Dec 2026 (Prague)  
+**Last updated:** 7 Dec 2026 (Prague)  
 **How the ranking works:** what matters to a working AI developer: capability, whether you can call it through an API today, price for the performance, and how new it is. Vendor benchmark claims are the vendors' own.
 
 ## What changed lately
 
+- **GLM-5.4 on Amazon Bedrock (4 Dec):** GLM-5.4 by Z.ai is now generally available on Amazon Bedrock (posted 4 Dec) for eligible enterprise customers through US and Global cross-Region inference profiles, with 1M context, up to 128K output and Low/High/Highest reasoning settings. It joins Mistral Cloud as a second hosted API; rank unchanged at #18.
 - **MiniMax M4 and Qwen4-35B-A3B (3–4 Dec):** MiniMax released M4, a 2.74T MoE (66B active, 1M context) on its API at $0.80/$3.10 per M tokens, with weights promised later; added at #12. Alibaba released Qwen4-35B-A3B, a small multimodal MoE (~3B active, 1M context) under Apache 2.0; added at #14 and to open weights. Inkling 2 Mini, GigaChat 4 and Step 5 dropped to keep the list at 20.
 - **Gemini 4 Live (2 Dec):** Google released Gemini 4 Live, a real-time voice model with about 0.39 s to first audio and 79.6% on Tau Voice v2, rolling out in AI Studio and the Gemini Live API. Added at #14. GLM-5.4 now has an API through Mistral Cloud (EU endpoints, $1.40/$4.40 per M tokens). Hy4 flash dropped to keep the list near 20.
 - **Amazon Ergo (1 Dec):** Amazon released Ergo at re:Invent, an open-weight 1.1T MoE (55B active) for coding agents, on Bedrock at $1/$3 per M tokens and over 400 tokens/s, with weights on Hugging Face. Added at #10 and to open weights. Gemini 4 Argon's intro price ended, so it is now $4/$20. Muse Ember dropped to keep the list near 20.
 - **Step 5 (1 Dec):** StepFun released Step 5, its flagship for agentic work, on the StepFun API (model ID step-5): 1M-token context, text/image/video input, five reasoning-effort levels, $1 in / $2.70 out per M tokens, same price as the September preview. StepFun reports 40 on the Artificial Analysis Intelligence Index, up from 29 for the preview. Added at #17; no weights released.
-- **d1.3-ultra (27 Nov):** Liquid AI released d1.3-ultra, its strongest hosted decision model, in the Liquid console (OpenRouter and Vercel 'soon'). It ties for #1 on the Artificial Analysis Decision Index v2.1 at 76.4 and adds ranking, number/date extraction from images and audio, and audio time spans. Added at #16; Gemini Decision 1 dropped to keep the list at 20, since d1.3-ultra and Jev now cover that slot at lower input prices.
 
 ## Ranked
 
@@ -37,7 +37,7 @@ AI models worth knowing about if you build with AI, and why each one matters.
 | 15 | LongCat-2.5 | Meituan | Nov 2026 (weights) | Open-weight agentic coding under MIT | 1.6T MoE / ~48B active with native image and video input; MIT license. Meituan's own scores put it near Claude Opus 5 on coding-agent benchmarks. | [huggingface.co](https://huggingface.co/meituan-longcat/LongCat-2.5) |
 | 16 | Gemini 4 Live | Google | 2 Dec 2026 | Real-time voice agents that talk, think and watch a screen | Google's new live audio model answers in about 0.39 s (over 3x faster than Gemini 3.8 Live), scores 79.6% on Tau Voice v2 at high thinking, and can speak up on its own when a camera or screen feed changes. Rolling out in Google AI Studio and the Gemini Live API with 2,000+ preset voices. | [blog.google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) |
 | 17 | MAI Code 2 | Microsoft | 17 Nov 2026 | Everyday enterprise coding at a low price | Microsoft's coding model, with a high-volume Code 2 Flash sibling. Microsoft claims 98% of GPT-6.1 Sol's coding performance at 40% of the cost (at a promotional price). Available in GitHub Copilot now; Code 2 Flash is in limited preview on Microsoft Foundry. | [microsoft.ai](https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/) |
-| 18 | GLM-5.4 | Z.ai | 23 Nov 2026 | Long agentic coding, and code that builds video, games and CAD | Z.ai's first Loop Transformer: 28 layers of its 750B GLM-5 base run twice, which Z.ai says puts it on par with 2T-3T parameter models. Now on an API: Mistral Cloud serves it on EU endpoints as `zai-glm-5-4` (1M context, up to 128K output, image input, thinking mode) at $1.40 in / $4.40 out per M tokens. Also in the GLM Coding Plan, ZCode and Z.ai Chat; open weights are promised later. | [z.ai](https://z.ai/blog/glm-5.4), [mistral.ai](https://mistral.ai/news/glm-5-4/) |
+| 18 | GLM-5.4 | Z.ai | 23 Nov 2026 | Long agentic coding, and code that builds video, games and CAD | Z.ai's first Loop Transformer: 28 layers of its 750B GLM-5 base run twice, which Z.ai says puts it on par with 2T-3T parameter models. Now on two clouds: Mistral Cloud serves it on EU endpoints as `zai-glm-5-4` (1M context, up to 128K output, image input, thinking mode) at $1.40 in / $4.40 out per M tokens, and since 4 Dec it is GA on Amazon Bedrock for eligible enterprise customers via US and Global cross-Region inference profiles. Also in the GLM Coding Plan, ZCode and Z.ai Chat; open weights are promised later. | [z.ai](https://z.ai/blog/glm-5.4), [mistral.ai](https://mistral.ai/news/glm-5-4/), [aws.amazon.com](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/) |
 | 19 | d1.3-ultra | Liquid AI | 27 Nov 2026 | Calibrated classify, rank and extract decisions | Liquid's new top decision model: like Jev, it returns probabilities instead of generated text, and adds ranking/top-k plus reading numbers and dates from pictures and audio. #1 (tied) on the Artificial Analysis Decision Index v2.1 at 76.4, about 191 ms per task, $0.042 per M input tokens, in the Liquid console now. | [x.com/liquidai](https://x.com/liquidai/status/2126374995399975380), [artificialanalysis.ai](https://artificialanalysis.ai/decision-models/d1-3-ultra) |
 | 20 | Jev 1.14 | TypeSafe AI | 14 Oct 2026 | Classifying, routing and scoring stuff in under a second | It's not a chatbot but a fast classifier: send it a state plus typed questions (Choice, Score, yes/no "Noul", Box) and get calibrated probabilities back in 70–500 ms instead of generated text. It never returns a type error, costs $0.042 per M input tokens, and output is free. | [docs.typesafe.ai](https://docs.typesafe.ai/models) |
 
@@ -78,6 +78,6 @@ README.md · reports/<domain>.md · reports/<domain>.pdf  (generated, never hand
 
 | Domain | Last updated | Reports |
 |---|---|---|
-| Relevant models (`ai-models`) | 4 Dec 2026 | [Markdown](reports/ai-models.md) · [PDF](reports/ai-models.pdf) |
+| Relevant models (`ai-models`) | 7 Dec 2026 | [Markdown](reports/ai-models.md) · [PDF](reports/ai-models.pdf) |
 
 Schema: [`db/schema.sql`](db/schema.sql) · Architecture and how to add a domain: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
