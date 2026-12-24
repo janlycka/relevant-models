@@ -5,16 +5,16 @@
 
 AI models worth knowing about if you build with AI, and why each one matters.
 
-**Last updated:** 23 Dec 2026 (Prague)  
+**Last updated:** 24 Dec 2026 (Prague)  
 **How the ranking works:** what matters to a working AI developer: capability, whether you can call it through an API today, price for the performance, and how new it is. Vendor benchmark claims are the vendors' own.
 
 ## What changed lately
 
+- **GLM-5.4 open weights (23 Dec):** Z.ai released open weights for GLM-5.4 (754B Loop Transformer, 1M context, text/image/video/file input) on Hugging Face with day-one SGLang, vLLM, TokenSpeed and Transformers support under the GLM-5.4 License (free commercial use; MaaS hosts over $1B revenue need Z.ai security review). GLM-5.4 re-enters at #13; MiniMax M4 (API-only, weights still pending) is retired to keep the list at 20.
 - **Claude Opus 5.6 and Sonnet 5.6 (21 Dec):** Anthropic launched both at unchanged prices; Opus 5.6 replaces Opus 5.5. Thinking is always on and structured outputs no longer guarantee schema match.
 - **Kimi K3.2 Flash in Kimi apps and Kimi Code (21-22 Dec):** Moonshot AI rolled out Kimi K3.2 Flash (`k3.2-flash`), its first Flash model with a 1M context and native image/video input, in Kimi apps and Kimi Code. Public API access (listed at ¥2/¥8 per M tokens) and open weights are promised in the coming weeks, so it is not ranked yet.
 - **Mistral 5 Flash and Nano previews (17 Dec):** Mistral released previews of Mistral 5 Flash (422B, 24B active) and Mistral 5 Nano (95B, 7B active, fits one Hopper GPU), built with NVIDIA, as open weights under a modified MIT license and on the Mistral API at $0.21/$0.60 and $0.105/$0.30 per M tokens. Flash enters at #13 and Nano at #16; GLM-5.4 and d1.3-ultra are retired to keep the list at 20.
 - **Gemini Helium GA (18 Dec):** Google made Gemini Helium (`gemini-helium`) generally available on the Gemini API free and paid tiers at $1.50/$7.50 per M tokens, succeeding Gemini 4 Hydrogen with five thinking levels, 55 on the AA Intelligence Index v5.1 at xhigh, and over 40% fewer output tokens at default thinking. Takes #7; Gemini 4 Hydrogen is retired.
-- **Gemini Live 1 GA (16 Dec):** Google made Gemini Live 1 generally available on the Gemini API's free and paid tiers: its production real-time voice and video model, with better multi-step tool completion and voice stability than Gemini 4 Live, plus a new Live Interactions API over WebRTC and WebSocket. It takes #17 and Gemini 4 Live is retired from the list (it stays active for existing integrations). Also new but not ranked: Gemini Live Duplex 1 (v1beta, full-duplex), Gemini Titanium (cyber-defense model for approved partners only) and Meta's Muse Video 2 and Muse Image 2 media models.
 
 ## Ranked
 
@@ -32,7 +32,7 @@ AI models worth knowing about if you build with AI, and why each one matters.
 | 10 | Kimi K3.1 Pro | Moonshot AI | 2 Nov 2026 (weights) | Open-weight frontier agentic coding | The biggest open-weight model here: 2.8T MoE / 104B active, 1M context, text+image. API as kimi-k3.1-pro; custom license. GA in GitHub Copilot since 15 Dec (hosted on Fireworks, off by default for Business/Enterprise). | [huggingface.co](https://huggingface.co/moonshotai/Kimi-K3.1-Pro), [github.blog](https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/) |
 | 11 | Amazon Ergo | Amazon | 1 Dec 2026 | Fast, cheap open-weight agentic coding | Amazon's first open-weight frontier model: a 1.1T MoE with 55B active, 1M context and 128K output, text only. On Bedrock as `amazon.ergo-1.0` at $1 in / $3 out per M tokens ($0.03 cached) and over 400 tokens/s; Amazon's own table puts it at 74.2% on DeepSWE, behind Kimi K3.1 Pro's 77.9%, but at much lower cost per task. Weights on Hugging Face, vLLM/SGLang support from day one. | [docs.aws.amazon.com](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html), [huggingface.co](https://huggingface.co/Amazon-FMR/Ergo), [aws.amazon.com](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/) |
 | 12 | Qwen4-Max | Alibaba (Qwen) | 16 Nov 2026 | Alibaba's flagship for coding, agents and visual reasoning | Now generally available on the QwenCloud API: a 2.4T-parameter MoE with 71B active per token, native vision and a 1M-token context. Alibaba says it is #6 on Code Arena and cuts cost per task about 60% versus Qwen3.8-Max. | [alibabacloud.com](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max) |
-| 13 | MiniMax M4 | MiniMax | 3 Dec 2026 | Cheap frontier-scale API model with a 1M context | MiniMax's new flagship: a 2.74T MoE with 66B active and a 1M-token context, on the MiniMax API at $0.80 in / $3.10 out per M tokens ($0.05 cached). A faster M4-Highspeed tier costs $1.60 in / $6.20 out. MiniMax says open weights will follow; they are not out yet. | [platform.minimax.io](https://platform.minimax.io/docs/pricing/overview), [x.com/MiniMax_AI](https://x.com/MiniMax_AI/status/2128508504067436763), [x.com/MiniMax_AI](https://x.com/MiniMax_AI/status/2132492682094133596) |
+| 13 | GLM-5.4 | Z.ai | 23 Nov 2026 (weights 23 Dec) | Open-weight agentic coding, long-context reasoning and video/game/CAD code | Z.ai's 754B Loop Transformer flagship (28 layers looped twice, 1M context, 128K output, text/image/video/file input), now open-weight on Hugging Face with day-one SGLang, vLLM, TokenSpeed and Transformers support. API at $1.40/$4.40 per M tokens ($0.26 cached) on Z.ai and Mistral Cloud (`zai-glm-5-4`), and GA on Amazon Bedrock. | [z.ai](https://z.ai/blog/glm-5.4), [mistral.ai](https://mistral.ai/news/glm-5-4/), [aws.amazon.com](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/), [huggingface.co](https://huggingface.co/zai-org/GLM-5.4) |
 | 14 | Mistral 5 Flash | Mistral AI | 17 Dec 2026 (preview) | Cheap open model for coding agents and everyday workloads | Mistral's new open flagship, built with NVIDIA: a 422B MoE with 24B active that Mistral says matches DeepSeek V4.1 Flash on its own coding eval and scores 40.4 on the AA Intelligence Index. Preview on the Mistral API at $0.21 in / $0.60 out per M tokens, on OpenRouter, and as weights on Hugging Face. | [mistral.ai](https://mistral.ai/news/mistral-5/), [huggingface.co](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) |
 | 15 | Muse Ember 1.1 | Meta | 8 Dec 2026 | Very cheap subagents: tool calls, extraction, routing | Meta's smallest model, updated: Meta says it is better at agents, coding and multimodal work at about half the cost per task of Ember 1.0. Free through 15 Dec, then $0.07/$0.35 per M tokens (30% cheaper, cached input 50% off, no long-prompt premium). muse-ember-1.1 on the Meta Model API and Muse Code, plus Google Cloud, Cloudflare, Oracle, OpenRouter, Vercel and others. | [research.meta.ai](https://research.meta.ai/blog/muse-ember-1-1) |
 | 16 | DeepSeek-V4.1-Flash-1214 | DeepSeek | 14 Dec 2026 | Cheap strong open model for coding agents, self-hosting | DeepSeek's updated Flash: MIT-licensed 763B weights with a 1M context, better computer use and parallel tool calls, served as deepseek-flash at unchanged prices. | [api-docs.deepseek.com](https://api-docs.deepseek.com/updates), [huggingface.co](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
@@ -49,6 +49,7 @@ Downloadable weights; the note gives the license.
 
 - **Kimi K3.1 Pro**: open now, custom license
 - **Amazon Ergo**: open now, Amazon Ergo Open-Weights License (commercial use OK)
+- **GLM-5.4**: open now, GLM-5.4 License (commercial use OK; >$1B-revenue MaaS hosts need Z.ai security review)
 - **Mistral 5 Flash**: open now (preview), Mistral Ecosystem Open-Weight 5 license (modified MIT; big companies and model hosters need a deal)
 - **DeepSeek-V4.1-Flash-1214**: open now, MIT
 - **Mistral 5 Nano**: open now (preview), Mistral Ecosystem Open-Weight 5 license (modified MIT; big companies and model hosters need a deal)
@@ -79,6 +80,6 @@ README.md · reports/<domain>.md · reports/<domain>.pdf  (generated, never hand
 
 | Domain | Last updated | Reports |
 |---|---|---|
-| Relevant models (`ai-models`) | 23 Dec 2026 | [Markdown](reports/ai-models.md) · [PDF](reports/ai-models.pdf) |
+| Relevant models (`ai-models`) | 24 Dec 2026 | [Markdown](reports/ai-models.md) · [PDF](reports/ai-models.pdf) |
 
 Schema: [`db/schema.sql`](db/schema.sql) · Architecture and how to add a domain: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
