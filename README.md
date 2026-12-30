@@ -5,16 +5,16 @@
 
 AI models worth knowing about if you build with AI, and why each one matters.
 
-**Last updated:** 29 Dec 2026 (Prague)  
+**Last updated:** 30 Dec 2026 (Prague)  
 **How the ranking works:** what matters to a working AI developer: capability, whether you can call it through an API today, price for the performance, and how new it is. Vendor benchmark claims are the vendors' own.
 
 ## What changed lately
 
+- **MiniCPM-o 5.5 open weights:** OpenBMB released MiniCPM-o 5.5 under Apache 2.0: a 35B-A3B MoE omni model that watches live video and audio while speaking and calling tools, with a hosted API on ModelBest. Notable for local real-time voice agents; not added to the ranking. No major new model from the big labs in the 29-30 Dec sweep.
 - **Kimi K3.2 Flash on Moonshot's own API (28 Dec):** Kimi K3.2 Flash is now self-serve on the Kimi API Platform at the same price as OpenRouter: $0.30 input, $1.20 output and $0.006 cached input per M tokens, flat across the 1M context. Open weights are still pending. Rank unchanged at #14.
 - **Kimi K3.2 Flash API on OpenRouter (25 Dec):** Kimi K3.2 Flash went live on OpenRouter, served by Moonshot AI, at $0.30/$1.20 per M tokens with a 1M context. Moonshot's own API platform still says contact sales, and open weights are still pending. Enters at #14 as a fast/cheap pick.
 - **Open-weight flash models from Tencent and Ant (24-25 Dec):** Tencent released Hy4.1 flash (220B total incl. 64B Engram, 12B active, text+image, 1M context, Tencent Hy License) and Ant's inclusionAI released Ling-3.3-flash (560B MoE, 25B active, text/image/video, 1M context, MIT, AA Intelligence Index 41) on Hugging Face. Noted, not ranked for now.
 - **GLM-5.4 open weights (23 Dec):** Z.ai released open weights for GLM-5.4 (754B Loop Transformer, 1M context, text/image/video/file input) on Hugging Face with day-one SGLang, vLLM, TokenSpeed and Transformers support under the GLM-5.4 License (free commercial use; MaaS hosts over $1B revenue need Z.ai security review). GLM-5.4 re-enters at #13; MiniMax M4 (API-only, weights still pending) is retired to keep the list at 20.
-- **Claude Opus 5.6 and Sonnet 5.6 (21 Dec):** Anthropic launched both at unchanged prices; Opus 5.6 replaces Opus 5.5. Thinking is always on and structured outputs no longer guarantee schema match.
 
 ## Ranked
 
@@ -82,6 +82,6 @@ README.md · reports/<domain>.md · reports/<domain>.pdf  (generated, never hand
 
 | Domain | Last updated | Reports |
 |---|---|---|
-| Relevant models (`ai-models`) | 29 Dec 2026 | [Markdown](reports/ai-models.md) · [PDF](reports/ai-models.pdf) |
+| Relevant models (`ai-models`) | 30 Dec 2026 | [Markdown](reports/ai-models.md) · [PDF](reports/ai-models.pdf) |
 
 Schema: [`db/schema.sql`](db/schema.sql) · Architecture and how to add a domain: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
